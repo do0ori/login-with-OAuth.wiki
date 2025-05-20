@@ -36,3 +36,10 @@ REFRESH_TOKEN_LIFETIME=30s
 ```
 REACT_APP_BASE_URL=http://localhost:3001/api
 ```
+
+# 🏃 실행하기
+
+- backend 폴더와 frontend 폴더에서 각각
+    - 라이브러리 설치: `npm install`
+    - 서비스 실행: `npm start`
+- http://localhost:3000 접속
